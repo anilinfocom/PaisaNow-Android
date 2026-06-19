@@ -1,0 +1,2 @@
+-keep class com.paisanow.app.** { *; }
+-keep class com.google.firebase.messaging.** { *; }

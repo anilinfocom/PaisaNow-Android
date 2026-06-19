@@ -1,0 +1,3 @@
+APK was not prebuilt in this Codex workspace unless Android SDK/Gradle is available locally.
+Open android-paisanow in Android Studio and run Build APK.
+The project is configured for package com.paisanow.app and live URL https://paisanow.world.
